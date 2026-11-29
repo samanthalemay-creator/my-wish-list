@@ -116,6 +116,24 @@
       "price": "",
       "priority": "Really want",
       "notes": "Check with Paul, I have no idea which ones I would need!"
+    },
+    {
+      "id": "e0f8b979-db41-4225-901f-26e2f61fec01",
+      "kid": "Sam",
+      "name": "Stihl Vacuum",
+      "url": "https://www.stihlusa.com/en/p/wet-dry-vacuum-cleaners-sea-20-battery-powered-hand-vacuum-1027415#sea-20-handheld-vacuum-cleaner-set-1027415",
+      "price": "",
+      "priority": "Really want",
+      "notes": "With the small accessory kit"
+    },
+    {
+      "id": "247c2f9f-5ae5-41ea-8793-d7b1cb51bc2f",
+      "kid": "Sam",
+      "name": "Micro cleaning Accessory Kit",
+      "url": "https://www.stihlusa.com/en/ap/sea-20-micro-cleaning-kit-1027412",
+      "price": "",
+      "priority": "Really want",
+      "notes": ""
     }
   ],
   "links": {
